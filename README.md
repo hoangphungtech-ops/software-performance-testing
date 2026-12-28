@@ -54,3 +54,9 @@ Chỉ chạy đối với ứng dụng local được phép kiểm thử. Kịch
 ## Phạm vi công khai
 
 Portfolio chỉ chứa phần tóm tắt kỹ thuật và kịch bản tái tạo từ báo cáo. Không bao gồm báo cáo nhóm đầy đủ, bảng phân công, thông tin định danh thành viên, ảnh chụp gốc hay mã nguồn ứng dụng JPetStore.
+
+## Lưu minh chứng khi chạy lại
+
+Chạy hai công cụ trên **cùng môi trường local**, cùng phiên bản JDK và cùng dữ liệu ứng dụng. Lưu file JSON từ k6, file JTL và Aggregate Report của JMeter; ghi ngày giờ, phiên bản tool, cấu hình VU và kết quả. Trước khi chia sẻ, rà soát để loại bỏ token, thông tin định danh, URL nội bộ không cần công khai và dữ liệu nhạy cảm.
+
+`python verify-report.py` kiểm tra tính nhất quán của bảng số liệu đã chép từ báo cáo (ngưỡng p95, tỷ lệ lỗi, HTTP 200); **không thay thế chạy performance test**. Kết quả lịch sử trong CSV không bị sửa hoặc gắn nhãn là lượt chạy mới.
