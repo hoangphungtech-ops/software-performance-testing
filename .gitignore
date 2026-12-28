@@ -1,0 +1,6 @@
+*.jtl
+*.log
+k6-summary.json
+jmeter-results/
+.env
+.DS_Store
